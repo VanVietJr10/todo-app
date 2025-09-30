@@ -1,0 +1,133 @@
+body {
+    background-color: #1f1e1e;
+    color: white;
+    overflow: hidden;
+}
+h1 {
+    text-align: center;
+}
+
+.todo-wrapper {
+    background-color: #353434;
+    padding: 2%;
+    width: fit-content;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 3%;
+    overflow-y: auto;
+    box-shadow: 0px 5px 7px rgb(27, 27, 27);
+    max-height: 80vh;
+}
+
+.todo-input {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-bottom: 1px solid gray;
+    padding-bottom: 25px;
+    margin-bottom: 25px;
+}
+
+.todo-input-item {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    margin-right: 25px;
+}
+
+.todo-input-item label {
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.todo-input-item input {
+    padding: 8px;
+    border-radius: 8px;
+    border: none;
+    width: 200px;
+}
+
+.todo-input-item input:focus {
+    outline: 2px solid rgb(0, 230, 122);
+}
+
+.btn-primary {
+    background-color: rgb(0, 230, 122);
+    color: white;
+    margin-top: 28px;
+    padding: 9px;
+    border-radius: 8px;
+    width: 60px;
+    cursor: pointer;
+}
+
+.btn-primary:hover {
+    background-color: rgb(4, 196, 106);
+}
+
+.secondaryBtn {
+    background-color: rgb(71, 71, 71);
+    color: white;
+    margin-top: 28px;
+    padding: 9px;
+    cursor: pointer;
+    width: fit-content;
+}
+
+.active {
+    background-color: rgb(4, 196, 106);;
+}
+
+.todo-list {
+    display: flex;
+    flex-direction: column;
+}
+
+.todo-list-item {
+    background-color: #414040;
+    padding: 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 10px;
+    padding-top: 10px;
+    margin-bottom: 10px;
+    box-shadow: 0px 3px 5px rgb(43, 42, 42);
+}
+
+.btn-area {
+    margin-bottom: 10px;
+}
+
+.todo-list-item h3{
+    color: rgb(0, 230 , 122);
+    font-size: 25px;
+    font-weight: bold;
+    margin: 0px;
+}
+
+.todo-list-item p {
+    font-size: 14px;
+    color: rgb(161, 161, 161);
+    margin-top: 8px;
+}
+
+.icon {
+    cursor: pointer;
+    font-size: 35px;
+}
+
+.icon:hover {
+    color: red;
+}
+
+.check-icon {
+    font-size: 35px;
+    color: rgb(0, 230, 122);
+    cursor: pointer;
+    margin-left: 10px;
+}
+
+.check-icon:hover {
+    color: rgb(4, 196, 106);
+}
